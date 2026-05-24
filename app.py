@@ -9,7 +9,7 @@ st.title("Chat with the PM")
 # Paste your actual key inside the quotation marks
 # --- 2. API Key Configuration ---
 # We use st.secrets to hide the key from public GitHub views
-API_KEY = st.secrets["AIzaSyDGwTXmr04o71Qor--mSFI-1Z_5_Uxl9SE"]
+API_KEY = st.secrets["GEMINI_API_KEY"]
 genai.configure(api_key=API_KEY)
 
 # --- 3. The Framework / Persona ---
